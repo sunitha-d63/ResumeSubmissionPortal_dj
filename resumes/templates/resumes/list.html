@@ -1,0 +1,8 @@
+<h2>Submitted Resumes</h2>
+<ul>
+    {% for resume in resumes %}
+    <li>{{ resume.name }} - {{ resume.position }} - <a href="{{ resume.resume.url }}">Download</a></li>
+    {% empty %}
+    <li>No resumes found.</li>
+    {% endfor %}
+</ul>
